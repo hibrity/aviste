@@ -1,7 +1,11 @@
 # Aviste
 
-Plataforma completa de streaming de vídeo descentralizada e federada, inspirada no PeerTube.
+Fork/adaptação do [PeerTube](https://github.com/chocobozzz/peertube) para uma plataforma completa de streaming de vídeo federada e P2P.
 
 ## Status
 
-Repositório inicial. A implementação será dividida em fases: arquitetura, backend, frontend, federação ActivityPub e streaming P2P.
+Base inicial copiada do PeerTube `develop` (v9.0.1). A adaptação para Aviste será feita por fases.
+
+## Licença
+
+AGPL-3.0. Consulte o arquivo `LICENSE`.
